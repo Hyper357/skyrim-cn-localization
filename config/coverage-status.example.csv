@@ -1,0 +1,2 @@
+mod_name,plugin_or_file,base_version,translation_source,translation_version,method,static_status,runtime_status,next_action
+Example Mod,Example Mod.esp,1.2.3,Example CHS,1.2.3,package,passed,not-tested,launch and inspect

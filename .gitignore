@@ -1,0 +1,54 @@
+# Local game and MO2 state
+mo2/
+Data/
+overwrite/
+downloads/
+staging/
+backups/
+.claude/
+
+# Skyrim binary or packaged assets
+*.esp
+*.esm
+*.esl
+*.bsa
+*.ba2
+*.pex
+*.pexbin
+*.nif
+*.dds
+*.fuz
+*.xwm
+*.zip
+*.7z
+*.rar
+
+# Local dictionaries and credentials
+*.eet
+*.sst
+*.sse
+*api_key*
+*apikey*
+*.key
+.env
+.env.*
+
+# Machine-specific paths, caches, and generated scratch output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+work/
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

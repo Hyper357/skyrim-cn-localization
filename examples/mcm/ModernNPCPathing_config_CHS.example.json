@@ -1,0 +1,51 @@
+{
+    "modName": "NPCPathingNG",
+    "displayName": "NPC 路径优化 NG",
+    "minMcmVersion": 9,
+    "pages": [
+        {
+            "pageDisplayName": "常规",
+            "cursorFillMode": "topToBottom",
+            "content": [
+                {"text": "NPC 路径优化 NG", "type": "header"},
+                {"id": "bEnabled", "text": "启用 NPC 路径优化 NG", "help": "总开关，立即生效。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|800"}},
+                {"text": "卡住检测", "type": "header"},
+                {"id": "fCheckInterval", "text": "检测间隔（秒）", "help": "每个 NPC 两次位置采样之间的间隔。数值越低反应越快，但会略微增加 CPU 占用。", "type": "slider", "valueOptions": {"min": 0.1, "max": 1.0, "step": 0.05, "formatString": "{2}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|801"}},
+                {"id": "iStuckThreshold", "text": "卡住阈值", "help": "采取行动前需要连续检测到卡住的次数。间隔 × 阈值 = 反应时间（默认约 1 秒）。随从的反应速度加倍。", "type": "slider", "valueOptions": {"min": 1, "max": 10, "step": 1, "formatString": "{0}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|802"}},
+                {"id": "fStuckDistance", "text": "卡住距离", "help": "NPC 尝试移动时，如果每次采样移动的距离小于此值，则视为卡住。", "type": "slider", "valueOptions": {"min": 1, "max": 10, "step": 0.5, "formatString": "{1}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|803"}},
+                {"id": "fCooldown", "text": "冷却时间（秒）", "help": "同一个 NPC 再次解除卡住前需要等待的秒数。随从使用该值的一半。", "type": "slider", "valueOptions": {"min": 0.5, "max": 10, "step": 0.5, "formatString": "{1}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|804"}},
+                {"id": "iActorsPerFrame", "text": "每帧扫描的 NPC 数量", "help": "轮流扫描的分片大小。数值为 10 时，繁忙城市可在几帧内完成扫描。", "type": "slider", "valueOptions": {"min": 1, "max": 50, "step": 1, "formatString": "{0}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|805"}},
+                {"text": "调试", "type": "header"},
+                {"id": "bDebugLogging", "text": "调试日志", "help": "将每次跑酷/传送事件记录到 NPCPathingNG.log。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80F"}}
+            ]
+        },
+        {
+            "pageDisplayName": "跑酷",
+            "cursorFillMode": "topToBottom",
+            "content": [
+                {"text": "SkyParkour 集成", "type": "header"},
+                {"id": "bEnableParkour", "text": "NPC 跑酷", "help": "卡住的 NPC 将通过 SkyParkour 动画翻越或攀爬。需要 SkyParkour V3 和 Nemesis/Pandora 补丁。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|806"}},
+                {"id": "iIndoorMode", "text": "室内跑酷", "help": "NPC 在室内区域可以进行的动作。默认：不进行任何动作（传送备用方案仍然有效）。", "type": "enum", "valueOptions": {"options": ["禁用", "台阶与翻越", "全部"], "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|807"}},
+                {"id": "fMaxClimbHeight", "text": "最大攀爬高度", "help": "NPC 会攀爬的最高边缘高度（游戏单位）。130（默认值）涵盖台阶、翻越和低矮/胸口高度的边缘；NPC 不会攀爬墙壁、房屋或山脉。提高到接近 250（SkyParkour 玩家自身的上限）可实现完整悬崖攀爬。注意：130 特意低于玩家范围，以便 NPC 保持在地面上。", "type": "slider", "valueOptions": {"min": 60, "max": 250, "step": 10, "formatString": "{0}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|808"}},
+                {"text": "EVG 动画穿越", "type": "header"},
+                {"id": "bEVGTraversal", "text": "NPC 使用 EVG 标记（无功能）", "help": "默认关闭，当前无法工作：引擎只允许 NPC 通过 AI 包进入家具，因此会拒绝基于激活的标记使用（SKSE 与 Papyrus 均已确认）。保留此选项是为了将来实现基于 AI 包的方案。EVG Animated Traversal 不是本模组的必需品，你自行使用 EVG 标记也不受此设置影响。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|811"}},
+                {"text": "传送备用方案", "type": "header"},
+                {"id": "bTeleportFallback", "text": "绕过传送", "help": "当 SkyParkour 和 EVG 都无法解决问题时，绕到障碍物旁并传送 NPC，作为经过碰撞验证的最终备用方案。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|809"}},
+                {"id": "fSnapDistance", "text": "绕过距离", "help": "绕过传送横向移动的距离。", "type": "slider", "valueOptions": {"min": 40, "max": 300, "step": 10, "formatString": "{0}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80A"}},
+                {"id": "iTeleportEscalation", "text": "传送最终阈值", "help": "NPC 在允许传送前必须尝试通过跑酷/EVG 脱困并失败的次数。数值越高，传送越少见，也越优先使用动画穿越。结合真实的墙体阻挡检查，可以防止 NPC 在能够寻路或攀爬时错误传送。", "type": "slider", "valueOptions": {"min": 1, "max": 10, "step": 1, "formatString": "{0}", "sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|812"}}
+            ]
+        },
+        {
+            "pageDisplayName": "随从与战斗",
+            "cursorFillMode": "topToBottom",
+            "content": [
+                {"text": "随从", "type": "header"},
+                {"id": "bFollowerReplay", "text": "随从重现你的跑酷动作", "help": "当你使用 SkyParkour 或 EVG 穿越标记后，抵达该位置的随从会重现这套动作。兼容 Nether's Follower Framework，以及任何将随从标记为队友的模组。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80E"}},
+                {"id": "bExcludeFollowers", "text": "排除随从", "help": "开启后，完全不处理随从（也会禁用动作重现）。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80C"}},
+                {"text": "战斗", "type": "header"},
+                {"id": "bExcludeInCombat", "text": "排除战斗中的 NPC", "help": "默认关闭，因此追赶你的守卫和敌人也可以跟随攀爬。如果你的设置中战斗跑酷造成异常，请开启此项。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80B"}},
+                {"id": "bExcludeMounted", "text": "排除骑乘中的 NPC", "help": "骑手及其坐骑将不受处理。推荐开启。", "type": "toggle", "valueOptions": {"sourceType": "GlobalValue", "sourceForm": "NPCPathingNG.esp|80D"}}
+            ]
+        }
+    ]
+}

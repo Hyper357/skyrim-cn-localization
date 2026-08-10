@@ -1,0 +1,299 @@
+[
+    {
+        "editor_id": "null",
+        "form_id": "0x80B|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Best show I've had all week...",
+        "string": "这可是我这周看过的最好戏码……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x80C|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Just take your time struggling, we will wait...",
+        "string": "慢慢挣扎吧，我们等着……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x80D|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Once you get out, we'll have a nice little surprise for you...",
+        "string": "等你出来，我们会给你准备一份小小的惊喜……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x80E|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "That's just hilarious",
+        "string": "真是太好笑了。",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x80F|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Don't hurt yourself sweetroll, we want you in one piece...",
+        "string": "别伤着自己，小甜心；我们想让你完整无缺……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x810|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Don't struggle too hard cupcake, you'll hurt your nails...",
+        "string": "别挣扎得太用力，小甜心，会弄伤指甲的……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x819|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Take your time elf, you don't want your skin to get even more yellow...",
+        "string": "慢慢来，精灵；你也不想让皮肤变得更黄吧……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81A|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "A wood elf in a trap? Weren't you supposed to be... nimble?",
+        "string": "木精灵落进陷阱了？你不是应该……很灵活吗？",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81B|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Nord shield maidens seem not so strong when trapped...",
+        "string": "诺德盾女落入陷阱后，似乎也没那么强……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81C|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "I'll never get tired of watching you struggle...",
+        "string": "看你挣扎，我永远不会腻。",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81D|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Wait, did that tentacle go through her entire body?!",
+        "string": "等等，那根触手穿过了她的整个身体？！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81E|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Are you enjoying yourself?",
+        "string": "你很享受吗？",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x81F|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Aren't you a mage? Can't cast a spell to get out?",
+        "string": "你不是法师吗？不能施法出来吗？",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x820|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "And they called me crazy when I wanted to place this thing here...",
+        "string": "我想把这东西放在这里时，他们还说我疯了……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x821|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Maybe we should keep you in there forever...",
+        "string": "也许我们该让你永远待在里面……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x831|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "I wonder what would happen If we just locked that chest?",
+        "string": "不知道我们把那个箱子锁上会怎么样？",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x832|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "If that thing impregnates her, will she birth little chests?!",
+        "string": "如果那东西让她怀孕，她会生出小箱子吗？！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x833|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "By the gods, those tendrils are relentless...",
+        "string": "诸神在上，那些卷须真是没完没了……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x834|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "You opened the wrong chest, thief...",
+        "string": "你打开了不该打开的箱子，小偷……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x836|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Hang in there, darling!",
+        "string": "坚持住，亲爱的！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x837|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Going by the amount of shaking, she seems to be having fun in that thing...",
+        "string": "看她抖得这么厉害，她似乎很享受那东西……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x816|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Now lets deal with your trapped friend...",
+        "string": "现在来处理你那个被困住的朋友……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x818|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "There they are!",
+        "string": "他们在那里！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x823|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "What the hell is this?!",
+        "string": "这到底是什么？！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x824|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Would you look at that, someone stepped into our trap",
+        "string": "看啊，有人踩进我们的陷阱了。",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x825|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Take a look at this!",
+        "string": "看看这个！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x826|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Over here!",
+        "string": "这边！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x827|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Over there!",
+        "string": "那边！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x82B|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Hah! Looks like we cought ourselves some dumb bitch",
+        "string": "哈！看来我们抓到了一只蠢货。",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x82C|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "You've got to be kidding me...",
+        "string": "你在开玩笑吧……",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x82D|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "What is going on here?!",
+        "string": "这里到底发生了什么？！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x835|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "On the Rope!",
+        "string": "上绳！",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x82A|GR_TrapDefeat.esp",
+        "type": "INFO NAM1",
+        "original": "Now lets deal with your friend...",
+        "string": "现在来处理你的朋友……",
+        "status": "TranslationComplete",
+        "index": 1
+    }
+]

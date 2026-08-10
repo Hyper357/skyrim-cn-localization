@@ -1,0 +1,36 @@
+[
+    {
+        "editor_id": "aaAranea2aDA081",
+        "form_id": "0x8E0|FDE Aranea.esp",
+        "type": "DIAL FULL",
+        "original": "Why not?",
+        "string": "为什么不呢？",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0xA59|FDE Aranea.esp",
+        "type": "INFO NAM1",
+        "original": "No one.",
+        "string": "没有人。",
+        "status": "TranslationComplete",
+        "index": 1
+    },
+    {
+        "editor_id": "aaAranea3Rayya2",
+        "form_id": "0xA48|FDE Aranea.esp",
+        "type": "DIAL FULL",
+        "original": "It was.",
+        "string": "是很孤单。",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "null",
+        "form_id": "0x881|FDE Aranea.esp",
+        "type": "INFO NAM1",
+        "original": "Yes.",
+        "string": "是的。",
+        "status": "TranslationComplete",
+        "index": 1
+    }
+]

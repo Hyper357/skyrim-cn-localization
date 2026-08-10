@@ -1,0 +1,16 @@
+{
+  "description": "按项目约定排序；同一 source 出现冲突时必须写入报告并人工确认。",
+  "priority": [
+    "withlight_or_heguang_combined.json",
+    "mod_specific_eet_or_sst",
+    "approved_project_dictionary.json",
+    "other_reference_dictionary.json"
+  ],
+  "rules": {
+    "exact_match_only_by_default": true,
+    "preserve_placeholders": true,
+    "preserve_newline_markers": true,
+    "require_cjk_for_chinese_result": true,
+    "never_resolve_conflicts_silently": true
+  }
+}

@@ -1,0 +1,66 @@
+[
+    {
+        "editor_id": "OSSDDoItHere",
+        "form_id": "0xD9B|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "Let's do it right here.",
+        "string": "就在这里做吧。",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDFollow",
+        "form_id": "0xD95|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "Follow me!",
+        "string": "跟我来！",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDHello",
+        "form_id": "0x803|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "(I'm pretty horny right now...)",
+        "string": "（我现在欲望很强……）",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDnoSex",
+        "form_id": "0x80A|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "Sorry, it's nothing... (Suppress)",
+        "string": "抱歉，没什么……（压下去）",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDStopFollow",
+        "form_id": "0xD98|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "Actually, nevermind...",
+        "string": "算了，当我没说……",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDtoSexAverage",
+        "form_id": "0x806|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "Hey, wanna fuck? (Persuade: Average)",
+        "string": "嘿，想来一发吗？（说服：普通）",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDtoSexEasy",
+        "form_id": "0x805|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "I'm desperate! I'll pay you <Global=OSSDGoldOffer> Septims for sex! (Persuade: Easy)",
+        "string": "我急得不行！我愿意为这次交易支付 <Global=OSSDGoldOffer> 塞普汀！（说服：简单）",
+        "status": "TranslationComplete"
+    },
+    {
+        "editor_id": "OSSDtoSexHard",
+        "form_id": "0x809|OStimSimpleDialog.esp",
+        "type": "DIAL FULL",
+        "original": "You look like you could use some company. I'm worth <Global=OSSDGoldPrice> Septims. (Persuade: Hard)",
+        "string": "看起来你需要有人陪伴。我值 <Global=OSSDGoldPrice> 塞普汀。（说服：困难）",
+        "status": "TranslationComplete"
+    }
+]

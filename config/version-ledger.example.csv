@@ -1,0 +1,2 @@
+original_mod_id,original_mod_name,original_version,original_file_id,translation_mod_id,translation_file_id,translation_version,original_plugin_sha256,translation_plugin_sha256,checked_at,decision,method,notes
+000000,Example Mod,1.2.3,000000,000001,000001,1.2.3,,,2026-01-01T00:00:00+08:00,matched,official-chs,示例行；替换为真实值后再使用
