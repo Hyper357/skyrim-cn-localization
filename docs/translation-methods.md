@@ -1,5 +1,7 @@
 # 翻译方法选择
 
+完整的“发现 → 版本匹配 → 文本来源判断 → 应用 → 验证 → 更新迁移”流程见[MOD 中文本地化计划：标准执行流程](localization-workflow.md)。本页只保留各翻译载体的快速选择。
+
 ## 方法 A：安装匹配的正式汉化包
 
 适用于完整、当前版本的中文包。应由 MO2/Nexus 下载流程取得，安装后单独建立汉化 mod，放在原 MOD 的覆盖优先级上方，并记录来源和 file ID。
@@ -34,3 +36,10 @@
 ## 自动翻译的边界
 
 自动词典只负责候选生成和一致性复用，不负责替代人工审校。长对白、任务条件、双关、性别/数量变化、脚本占位符和 lore 专名至少抽样人工检查。
+
+## Papyrus、SWF 和 DLL 的边界
+
+- Papyrus 有源码时，优先修改 `.psc` 后重新编译；只有 `.pex` 时才使用 xTranslator/Champollion 备用路线。
+- Dynamic Translation Framework 适用于 `$KEY`、翻译请求或已接入 provider 的脚本，不会自动扫描任意写死的 `Debug.Notification("English")`。
+- SWF 先使用外部翻译表、Scaleform Translation Plus Plus NG 或 DTF，最后才用 JPEXS 重建 SWF。
+- DLL 必须有作者提供的翻译入口、源码级 CommonLibSSE-NG 支持或专用兼容插件；闭源 DLL 不做通用二进制字符串替换。

@@ -74,6 +74,7 @@ MO2 最近安装/更新排序
 
 详细规则见：
 
+- [MOD 中文本地化计划：标准执行流程](docs/localization-workflow.md)
 - [本地化扫描流程](docs/localization-scan.md)
 - [翻译安全性审计](docs/translation-safety.md)
 - [版本匹配与防错](docs/version-matching.md)
