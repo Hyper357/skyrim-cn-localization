@@ -7,6 +7,8 @@
 - 原 MOD 名称、Nexus mod ID、版本和 file ID。
 - 汉化来源、汉化 mod/file ID、版本和更新时间。
 - 原插件或文本文件 SHA-256。
+- **翻译安全性审计结果**：`audit-translation-safety.py` 的输出（`batch-safety.csv`）。
+  `CRITICAL`（EDID/VMAD 被改）的包禁止提交为“可安装”。
 - 处理方法：正式包、loose-file、DSD、隔离 ESP 或人工。
 - 未命中数量、冲突数量和是否完成游戏内验证。
 - 如果使用旧汉化作参考，明确写出它不是当前匹配包。

@@ -16,6 +16,7 @@
 - placeholder、换行标记和格式字符串前后一致。
 - FormID、插件名、DSD 类型和 index 一致。
 - 原文件和结果文件的 SHA-256 已记录。
+- **翻译安全性审计通过**：`audit-translation-safety.py` 无 CRITICAL（EDID/VMAD 未被动），WARN 已人工确认。
 - 没有绝对路径、密钥、下载包或备份被提交。
 
 ## 游戏内检查
