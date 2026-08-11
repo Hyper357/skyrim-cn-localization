@@ -14,6 +14,7 @@
 6. **ESP/ESM 不直接二进制写回**：Spriggit 只作为隔离读取、翻译和比较工具；中文写回必须经过独立验证。当前经验表明，部分 Spriggit 回写链会丢失中文或变成 `?`。
 7. **先备份再应用**：每次 live 文件、MO2 modlist 或覆盖层变化都要有本地备份、集中备份和 SHA-256。
 8. **“已翻译”不等于“游戏已验证”**：静态 JSON/文本检查和游戏内显示验证分别记录。
+9. **翻译只许改显示文本**：EDID、FormID、VMAD 脚本属性、路径、占位符一律不许动；汉化包必须通过翻译安全性审计（`audit-translation-safety.py`），否则禁止安装——破坏性翻译会导致引用断裂、脚本失效、存档进不去、CTD。
 
 ## 快速开始
 
@@ -34,6 +35,15 @@ python tools/spriggit_dictionary_translate.py --help
 python tools/generate-dsd-from-spriggit.py --help
 python tools/generate-dsd-from-sst.py --help
 ```
+
+### 检测未汉化 MOD
+
+```powershell
+python tools/scan-localization.py --mo2 "<你的 MO2 实例目录>" --verify 15 --downloads
+```
+
+一次性输出全量未汉化清单（按对话量排序）、lingua 语言验证、downloads 库对照。
+增量检测用 `--previous <上次的 scan.csv>`；详见 [本地化扫描流程](docs/localization-scan.md)。
 
 ### 每个 MOD 的最小记录
 
@@ -56,12 +66,16 @@ MO2 最近安装/更新排序
 查找精确版本中文包
         ↓
 版本台账 + 文件哈希核验
-        ├─ matched → 安装/启用汉化包 → 静态检查 → 游戏验证
+        ├─ matched → 翻译安全性审计 ← 未通过则禁止安装（EDID/VMAD 被改会 CTD）
+        │            ↓
+        │        安装/启用汉化包 → 静态检查 → 游戏验证
         └─ 无匹配/过时 → 词典匹配 → DSD/MCM 兜底 → 人工审阅 → 静态检查 → 游戏验证
 ```
 
 详细规则见：
 
+- [本地化扫描流程](docs/localization-scan.md)
+- [翻译安全性审计](docs/translation-safety.md)
 - [版本匹配与防错](docs/version-matching.md)
 - [来源选择与词典优先级](docs/source-selection.md)
 - [翻译方法选择](docs/translation-methods.md)
