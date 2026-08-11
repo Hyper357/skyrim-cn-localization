@@ -105,6 +105,10 @@ def audit(orig: Path, trans: Path) -> list[dict]:
                     issues.append({"formid": "%08X" % fid, "record": rtype, "level": "WARN",
                                    "kind": "NAME-binary-changed", "detail": st})
                 continue
+            if st in ("DNAM", "RNAM") and _text_like(vals[0]):
+                # text-in-disguise fields: MGEF/SPEL description (DNAM),
+                # activator prompt (RNAM). Translation of these is legitimate.
+                continue
             if st in CRITICAL_IF_CHANGED:
                 issues.append({"formid": "%08X" % fid, "record": rtype, "level": "CRITICAL",
                                "kind": f"{st}-changed", "detail": st})
